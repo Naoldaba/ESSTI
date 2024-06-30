@@ -1,0 +1,43 @@
+/* Admin dashboard styles (uses base.css tokens) */
+
+.admin-wrap { max-width: 1100px; margin: 0 auto; padding: 100px 20px 60px; }
+
+/* Login */
+.login-box {
+  max-width: 400px; margin: 120px auto; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow);
+}
+.login-box h1 { margin-top: 0; font-size: 2.4rem; }
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: 1.4rem; margin-bottom: 6px; color: var(--text-muted); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 10px 12px; font-size: 1.5rem; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text);
+}
+.field textarea { min-height: 120px; resize: vertical; }
+
+.admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.admin-header h1 { font-size: 2.8rem; margin: 0; }
+
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--border); }
+.tab-btn {
+  background: none; border: none; color: var(--text-muted); font-size: 1.5rem;
+  padding: 10px 16px; cursor: pointer; border-bottom: 3px solid transparent;
+}
+.tab-btn.active { color: var(--text); border-bottom-color: var(--brand-orange); }
+.panel { display: none; }
+.panel.active { display: block; }
+
+table { width: 100%; border-collapse: collapse; font-size: 1.4rem; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-muted); font-weight: 600; }
+
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 1.2rem; }
+.pill.yes { background: #0a7d2833; color: #39d353; }
+.pill.no { background: #c0152f33; color: #ff6b6b; }
+
+.toolbar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+.msg { font-size: 1.4rem; margin: 10px 0; min-height: 1.4em; }
+.msg.ok { color: #39d353; } .msg.error { color: #ff6b6b; }
+.row-actions button { font-size: 1.3rem; padding: 4px 10px; margin-right: 6px; }
+.danger { background: var(--brand-red); }

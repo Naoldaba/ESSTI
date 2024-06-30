@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Admin — ESSTI</title>
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+  <link rel="stylesheet" href="style/base.css">
+  <link rel="stylesheet" href="style/admin.css">
+</head>
+<body data-theme="dark">
+
+  <!-- Login view -->
+  <section id="login-view">
+    <form class="login-box" id="login-form" novalidate>
+      <h1>ESSTI Admin</h1>
+      <div class="field">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" required autocomplete="current-password">
+      </div>
+      <p class="msg" id="login-msg"></p>
+      <button type="submit" class="btn" style="width:100%">Sign in</button>
+    </form>
+  </section>
+
+  <!-- Dashboard view -->
+  <section id="dash-view" class="admin-wrap" hidden>
+    <div class="admin-header">
+      <h1>Dashboard</h1>
+      <div>
+        <span id="who" style="color:var(--text-muted);font-size:1.4rem;margin-right:12px"></span>
+        <button class="btn btn-outline" id="logout-btn">Log out</button>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="news">News / Events</button>
+      <button class="tab-btn" data-tab="registrations">Registrations</button>
+      <button class="tab-btn" data-tab="messages">Messages</button>
+      <button class="tab-btn" data-tab="subscribers">Subscribers</button>
+    </div>
+
+    <!-- News -->
+    <div class="panel active" id="panel-news">
+      <form id="news-form" class="card" style="margin-bottom:24px">
+        <h3 style="margin-top:0" id="news-form-title">Add news / event</h3>
+        <input type="hidden" id="news-id">
+        <div class="field"><label for="news-title">Title</label><input id="news-title" required></div>
+        <div class="field"><label for="news-summary">Summary</label><input id="news-summary"></div>
+        <div class="field"><label for="news-body">Body</label><textarea id="news-body" required></textarea></div>
+        <div class="field"><label for="news-image">Image URL</label><input id="news-image" type="url"></div>
+        <div class="field"><label for="news-category">Category</label>
+          <select id="news-category"><option value="news">News</option><option value="event">Event</option></select>
+        </div>
+        <div class="field"><label for="news-date">Event date (events only)</label><input id="news-date" type="date"></div>
+        <div class="field"><label><input type="checkbox" id="news-published" checked> Published</label></div>
+        <p class="msg" id="news-msg"></p>
+        <button type="submit" class="btn">Save</button>
+        <button type="button" class="btn btn-outline" id="news-cancel" hidden>Cancel edit</button>
+      </form>
+      <table><thead><tr><th>Title</th><th>Category</th><th>Published</th><th>Actions</th></tr></thead>
+        <tbody id="news-rows"></tbody></table>
+    </div>
+
+    <!-- Registrations -->
+    <div class="panel" id="panel-registrations">
+      <table><thead><tr><th>Name</th><th>Email</th><th>Interest</th><th>Date</th></tr></thead>
+        <tbody id="reg-rows"></tbody></table>
+    </div>
+
+    <!-- Messages -->
+    <div class="panel" id="panel-messages">
+      <table><thead><tr><th>From</th><th>Subject</th><th>Message</th><th>Handled</th></tr></thead>
+        <tbody id="msg-rows"></tbody></table>
+    </div>
+
+    <!-- Subscribers -->
+    <div class="panel" id="panel-subscribers">
+      <table><thead><tr><th>Email</th><th>Subscribed</th></tr></thead>
+        <tbody id="sub-rows"></tbody></table>
+    </div>
+  </section>
+
+  <script defer src="scriptlang/api.js"></script>
+  <script defer src="scriptlang/admin.js"></script>
+</body>
+</html>

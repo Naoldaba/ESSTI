@@ -5,7 +5,7 @@ body{
     margin:0;
     padding:0;
     height: 100vh;
-    background-image:url(/images/background-3.png);
+    background-image:url(../images/background-3.png);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -60,4 +60,37 @@ button{
     border-radius: 20px;
     margin: 40px 0;
     height: 40px;
+    cursor: pointer;
 }
+button:disabled{ opacity: 0.6; cursor: wait; }
+
+select{
+    color: #000;
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    padding-left: 16px;
+    border: none;
+    background-color: #fff;
+    font-size: 16px;
+}
+
+.form-status{
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+.form-status.ok{ color: #0a7d28; }
+.form-status.error{ color: #c0152f; }
+
+#mainbox .home-link{
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 6px;
+}
+#mainbox .home-link:hover{ text-decoration: underline; }

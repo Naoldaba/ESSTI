@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — ESSTI</title>
+  <meta name="description" content="A gallery of space imagery from the Ethiopian Space Science and Technology Institute.">
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+  <link rel="stylesheet" href="style/base.css">
+  <style>
+    .gallery { columns: 3 240px; column-gap: 16px; }
+    .gallery img { width: 100%; margin-bottom: 16px; border-radius: 8px; break-inside: avoid; display: block; }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 2000; display: none;
+      align-items: center; justify-content: center; background: rgba(0,0,0,0.9); padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 90vw; max-height: 85vh; border-radius: 8px; }
+    .lightbox button {
+      background: #ffffff22; color: #fff; border: none; cursor: pointer; border-radius: 8px;
+    }
+    .lb-close { position: absolute; top: 16px; right: 20px; font-size: 3rem; width: 48px; height: 48px; }
+    .lb-prev, .lb-next { font-size: 4rem; width: 60px; height: 80px; margin: 0 8px; }
+  </style>
+</head>
+<body data-page="gallery">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero" style="background-image:linear-gradient(rgba(11,16,38,0.6),rgba(11,16,38,0.85)),url(images/background-1.webp)">
+      <div><h1>Gallery</h1><p>Click any image to view it full-size.</p></div>
+    </section>
+    <section class="section">
+      <div class="container gallery">
+        <img src="images/background-1.webp" alt="Starfield over the horizon">
+        <img src="images/milkyway-background.webp" alt="The Milky Way galaxy">
+        <img src="images/blackhole-background.jpg" alt="Artist's view of a black hole">
+        <img src="images/sun-background.jpg" alt="The Sun">
+        <img src="images/planet-background.jpg" alt="A planet in space">
+        <img src="images/jupiter.png" alt="Jupiter">
+        <img src="images/saturn.webp" alt="Saturn and its rings">
+        <img src="images/mars.webp" alt="Mars, the red planet">
+        <img src="images/earth.jpg" alt="Earth from space">
+        <img src="images/neptune.jpg" alt="Neptune">
+        <img src="images/uranus.jpg" alt="Uranus">
+        <img src="images/entoto.jfif" alt="Entoto Observatory">
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script defer src="scriptlang/components.js"></script>
+  <script defer src="scriptlang/gallery.js"></script>
+</body>
+</html>

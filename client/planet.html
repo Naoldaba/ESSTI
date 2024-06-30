@@ -2,34 +2,30 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>Planets</title>
-        <link rel="stylesheet" href="/fontawesome-free-6.4.2-web/css/all.css">
+        <title>Planets — ESSTI</title>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="/style/planet.css">
-        <link rel="icon" href="/images/planet-background.jpg">
+        <meta name="description" content="Explore the eight planets of our Solar System — facts and features from Mercury to Neptune.">
+        <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+        <link rel="stylesheet" href="style/base.css">
+        <link rel="stylesheet" href="style/planet.css">
+        <link rel="icon" href="images/logo.jpg">
     </head>
-    <body>
-        <header>
-            <div>
-                <img id='logo' src="/images/logo.jpg">
-                <span id="logo_name">ESSTI</span>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="index.html#sec-2" >About</a></li>
-                    <li><a href="index.html#sec-3" >Astronomy</a></li>
-                    <li><a href="#footer" >Contact Us</a></li>
-                </ul>
-            </nav>
-            <input type="button" value="Sign Up for Membership">
-            <div id="nav-toggler"><i class="fas fa-bars"></i></div>
-            <div id="nav-drop"></div>
-        </header>
+    <body data-page="planets">
+        <div id="site-header"></div>
         <section class="planet">
             <h1>PLANETS</h1>
         </section>
+        <nav class="planet-jump" aria-label="Jump to planet">
+            <a href="#mercury">Mercury</a>
+            <a href="#venus">Venus</a>
+            <a href="#earth">Earth</a>
+            <a href="#mars">Mars</a>
+            <a href="#jupiter">Jupiter</a>
+            <a href="#saturn">Saturn</a>
+            <a href="#uranus">Uranus</a>
+            <a href="#neptune">Neptune</a>
+        </nav>
         <section class='bg' id="mercury">
             <div class="narative">
                 <h1>MERCURY</h1>
@@ -121,7 +117,7 @@
                     <li><span>Diameter: </span> 7,926 miles (12,760 km)</li>
                     <li><span>Orbit: </span>365.24 days</li>
                     <li><span>Day: </span>23 hours, 56 minutes</li>
-                    <li><span>Numer of moons: </span>1</li>
+                    <li><span>Number of moons: </span>1</li>
                 </ul>
             </div>
         </section>
@@ -161,7 +157,7 @@
                     <li><span>Named </span> for the Roman god of war</li>
                     <li><span>Diameter: </span>4,217 miles (6,787 km) </li>
                     <li><span>Day: </span> Just more than one Earth day (24 hours, 37 minutes)</li>
-                    <li><span>Numer of moons: </span>2</li>
+                    <li><span>Number of moons: </span>2</li>
                 </ul>
             </div>
         </section>
@@ -181,7 +177,7 @@
                     <li><span>Diameter: </span>86,881 miles (139,822 km)</li>
                     <li><span>Orbit: </span>11.9 Earth years</li>
                     <li><span>Day: </span>9.8 Earth hours</li>
-                    <li><span>Numer of moons: </span>79 (53 confirmed, 26 provisional)</li>
+                    <li><span>Number of moons: </span>79 (53 confirmed, 26 provisional)</li>
                 </ul>
             </div>
         </section>
@@ -200,7 +196,7 @@
                     <li><span>Diameter: </span>74,900 miles (120,500 km)</li>
                     <li><span>Orbit: </span> 29.5 Earth years</li>
                     <li><span>Day: </span> About 10.5 Earth hours</li>
-                    <li><span>Numer of moons: </span>82 (53 confirmed, 29 provisional)</li>
+                    <li><span>Number of moons: </span>82 (53 confirmed, 29 provisional)</li>
                 </ul>
             </div>
         </section>
@@ -220,7 +216,7 @@
                     <li><span>Diameter: </span>31,763 miles (51,120 km)</li>
                     <li><span>Orbit: </span>84 Earth years</li>
                     <li><span>Day: </span>18 Earth hours</li>
-                    <li><span>Numer of moons: </span>27</li>
+                    <li><span>Number of moons: </span>27</li>
                 </ul>
             </div>
         </section>
@@ -239,41 +235,13 @@
                     <li><span>Diameter: </span>30,775 miles (49,530 km)</li>
                     <li><span>Orbit: </span>165 Earth years</li>
                     <li><span>Day: </span>19 Earth hours</li>
-                    <li><span>Numer of moons: </span>14</li>
+                    <li><span>Number of moons: </span>14</li>
                 </ul>
             </div>
         </section>
-        <section id='footer' class="footer">
-            <div class="vision">
-                <h1>VISION</h1>
-                <p>To see Ethiopia in 2017, benefiting from
-                 space science and technology development and 
-                 contributing to the development of the sector.</p>
-            </div>
-            <div class="mission">
-                <h1>MISSION</h1>
-                <p>Contribute to the development
-                 of the national economy by providing 
-                 creative and social services to our 
-                 people and improving their living conditions
-                in the field of space science and technology, 
-                In astronomy and astrophysics, on earth view 
-                global and to provide competitive research in 
-                aeronautics and astronomy, manpower training 
-                and international relations.</p>
-            </div>
-            <div class="social-media">
-                <h1>SOCIAL MEDIA</h1>
-                <i id='face' class="fa-brands fa-facebook-f fa-beat-fade"></i>
-                <i id="twit" class="fa-brands fa-x-twitter fa-beat-fade"></i>
-                <i id="you" class="fa-brands fa-youtube fa-beat-fade"></i>
-                <i id="linked" class="fa-brands fa-linkedin fa-beat-fade"></i>
-            </div>
-        </section>
-        <div id="copy-right">
-                <p id="institute">Space Science & Geospacial Instiutute</p>
-                <p>Copyright ESSTI @ 2023</p>
-        </div>
-        <script difer src="/scriptlang/App.js"></script>
+        <div id="site-footer"></div>
+
+        <script defer src="scriptlang/components.js"></script>
+        <script defer src="scriptlang/app.js"></script>
     </body>
 </html>

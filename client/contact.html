@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — ESSTI</title>
+  <meta name="description" content="Get in touch with the Ethiopian Space Science and Technology Institute.">
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+  <link rel="stylesheet" href="style/base.css">
+  <style>
+    .contact-grid { display: grid; gap: 30px; grid-template-columns: 1fr 1fr; }
+    .contact-form .field { margin-bottom: 16px; }
+    .contact-form label { display:block; font-size:1.4rem; margin-bottom:6px; color:var(--text-muted); }
+    .contact-form input, .contact-form textarea {
+      width:100%; padding:12px; font-size:1.5rem; border-radius:8px;
+      border:1px solid var(--border); background:var(--bg-elevated); color:var(--text);
+    }
+    .contact-form textarea { min-height:140px; resize:vertical; }
+    .info-item { display:flex; gap:12px; margin-bottom:18px; font-size:1.6rem; }
+    .info-item i { color:var(--brand-orange); font-size:2rem; width:28px; text-align:center; }
+    .form-status.ok { color:#39d353; } .form-status.error { color:#ff6b6b; }
+    @media (max-width:800px){ .contact-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero" style="background-image:linear-gradient(rgba(11,16,38,0.6),rgba(11,16,38,0.85)),url(images/sun-background.jpg)">
+      <div><h1>Contact Us</h1><p>Questions, partnerships, or media enquiries — we'd love to hear from you.</p></div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Reach us</h2>
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i>
+            <span>Space Science &amp; Geospatial Institute<br>Addis Ababa, Ethiopia</span></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><span>info@essti.gov.et</span></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><span>+251 11 000 0000</span></div>
+          <div class="info-item"><i class="fa-solid fa-satellite-dish"></i>
+            <span>Entoto Observatory and Research Center</span></div>
+        </div>
+
+        <form class="contact-form card" data-essti-form="contact" novalidate>
+          <h2 style="margin-top:0">Send a message</h2>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <p data-form-status class="form-status"></p>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script defer src="scriptlang/components.js"></script>
+  <script defer src="scriptlang/api.js"></script>
+  <script defer src="scriptlang/forms.js"></script>
+</body>
+</html>
