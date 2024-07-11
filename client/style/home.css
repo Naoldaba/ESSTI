@@ -85,6 +85,17 @@
     & a { text-decoration: none; color: #000; display: block; padding: 4px; }
 }
 
+/* NASA Picture of the Day */
+.apod { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; margin-top: 20px; }
+.apod .apod-media img, .apod .apod-media iframe {
+  width: 100%; height: 360px; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border);
+}
+.apod .apod-kicker { color: var(--brand-orange); font-size: 1.3rem; letter-spacing: 0.05em; text-transform: uppercase; margin: 0 0 6px; }
+.apod .apod-text h3 { font-size: 2.4rem; margin: 0 0 10px; }
+.apod .apod-text p { color: var(--text-muted); font-size: 1.55rem; }
+.apod .apod-credit { font-size: 1.3rem; font-style: italic; }
+@media (max-width: 800px) { .apod { grid-template-columns: 1fr; } }
+
 /* Newsletter band */
 .newsletter {
     background: var(--surface);

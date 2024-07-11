@@ -1,0 +1,198 @@
+[
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "image": "images/mercury.jpg",
+    "color": "#b7b0a8",
+    "au": 0.39,
+    "size": 8,
+    "diameterKm": 4878,
+    "orbitDays": 88,
+    "dayHours": 1407.6,
+    "moons": 0,
+    "narrative": [
+      "Mercury is the closest planet to the Sun and the smallest planet in the Solar System \u2014 only a little larger than Earth's Moon. Mercury zips around the Sun in only 88 days, and because it is so close to our star it experiences dramatic changes between its day and night temperatures, which can reach a scorching 450 \u00b0C in the day and drop to minus 180 \u00b0C at night.",
+      "Mercury's atmosphere is very thin and primarily composed of oxygen, sodium, hydrogen, helium and potassium. Because the atmosphere is so thin it cannot stop incoming meteors, so its surface is pockmarked with craters, just like our Moon."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "Known to the ancient Greeks; visible to the naked eye" },
+      { "label": "Named for", "value": "The messenger of the Roman gods" },
+      { "label": "Diameter", "value": "4,878 km (3,031 mi)" },
+      { "label": "Orbit", "value": "88 Earth days" },
+      { "label": "Day", "value": "58.6 Earth days" },
+      { "label": "Moons", "value": "0" }
+    ]
+  },
+  {
+    "id": "venus",
+    "name": "Venus",
+    "image": "images/venus.jpg",
+    "color": "#e6c88c",
+    "au": 0.72,
+    "size": 15,
+    "diameterKm": 12104,
+    "orbitDays": 225,
+    "dayHours": 5832,
+    "moons": 0,
+    "narrative": [
+      "Venus is the second planet from the Sun and the hottest planet in the Solar System. Its thick atmosphere is extremely toxic and composed of sulfuric acid clouds, making the planet an extreme example of the greenhouse effect.",
+      "The average surface temperature on Venus is 465 \u00b0C, and at 92 bar the surface pressure would crush you. Oddly, Venus spins slowly from east to west \u2014 the opposite direction of most other planets.",
+      "Venus is sometimes called Earth's twin because the two are similar in size, and radar images beneath its atmosphere reveal numerous mountains and volcanoes. Beyond that, the planets could not be more different."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "Known to the ancient Greeks; visible to the naked eye" },
+      { "label": "Named for", "value": "The Roman goddess of love and beauty" },
+      { "label": "Diameter", "value": "12,104 km (7,521 mi)" },
+      { "label": "Orbit", "value": "225 Earth days" },
+      { "label": "Day", "value": "243 Earth days" },
+      { "label": "Moons", "value": "0" }
+    ]
+  },
+  {
+    "id": "earth",
+    "name": "Earth",
+    "image": "images/earth.jpg",
+    "color": "#4f90c4",
+    "au": 1.0,
+    "size": 16,
+    "diameterKm": 12760,
+    "orbitDays": 365.24,
+    "dayHours": 23.93,
+    "moons": 1,
+    "narrative": [
+      "Earth, our home planet, is the third planet from the Sun. It is a water world, with two-thirds of the planet covered by water. Earth's atmosphere is rich in nitrogen and oxygen, and it is the only world known to harbor life.",
+      "Earth rotates on its axis at about 1,600 km/h (1,000 mph) at the equator, and the planet races around the Sun at more than 29 km per second."
+    ],
+    "facts": [
+      { "label": "Name origin", "value": "From \u201cdie Erde,\u201d the German word for \u201cthe ground\u201d" },
+      { "label": "Diameter", "value": "12,760 km (7,926 mi)" },
+      { "label": "Orbit", "value": "365.24 days" },
+      { "label": "Day", "value": "23 hours, 56 minutes" },
+      { "label": "Moons", "value": "1" }
+    ]
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "image": "images/mars.webp",
+    "color": "#c1562f",
+    "au": 1.52,
+    "size": 11,
+    "diameterKm": 6787,
+    "orbitDays": 687,
+    "dayHours": 24.62,
+    "moons": 2,
+    "narrative": [
+      "Mars is the fourth planet from the Sun \u2014 a cold, desert-like planet covered in iron-oxide dust that gives it its signature red hue. Mars shares similarities with Earth: it is rocky, has mountains, valleys and canyons, and storm systems ranging from local dust devils to planet-engulfing dust storms.",
+      "Substantial evidence suggests that billions of years ago Mars was a much warmer, wetter world with rivers and perhaps oceans. Although its atmosphere is now too thin for liquid water to persist on the surface, remnants of that wetter Mars still exist today.",
+      "Scientists think ancient Mars had conditions that could support microbial life. The hope of finding signs of past \u2014 or even present \u2014 life has driven numerous missions, making Mars one of the most explored planets in the Solar System."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "Known to the ancient Greeks; visible to the naked eye" },
+      { "label": "Named for", "value": "The Roman god of war" },
+      { "label": "Diameter", "value": "6,787 km (4,217 mi)" },
+      { "label": "Day", "value": "24 hours, 37 minutes" },
+      { "label": "Moons", "value": "2" }
+    ]
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "image": "images/jupiter.png",
+    "color": "#d8b48a",
+    "au": 5.2,
+    "size": 34,
+    "diameterKm": 139822,
+    "orbitDays": 4333,
+    "dayHours": 9.8,
+    "moons": 79,
+    "narrative": [
+      "Jupiter is the fifth planet from the Sun and the largest in the Solar System. The gas giant is more than twice as massive as all the other planets combined.",
+      "Its swirling clouds are colorful due to trace gases including ammonia ice, ammonium hydrosulfide crystals, and water ice and vapor.",
+      "A famous feature is Jupiter's Great Red Spot, a giant storm more than 16,000 km wide that has raged for at least 150 years. Jupiter has a strong magnetic field and dozens of moons, including Ganymede, the largest moon in the Solar System."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "Known to the ancient Greeks; visible to the naked eye" },
+      { "label": "Named for", "value": "The ruler of the Roman gods" },
+      { "label": "Diameter", "value": "139,822 km (86,881 mi)" },
+      { "label": "Orbit", "value": "11.9 Earth years" },
+      { "label": "Day", "value": "9.8 Earth hours" },
+      { "label": "Moons", "value": "79+" }
+    ]
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "image": "images/saturn.webp",
+    "color": "#e3d19a",
+    "au": 9.58,
+    "size": 29,
+    "diameterKm": 120500,
+    "orbitDays": 10759,
+    "dayHours": 10.5,
+    "moons": 82,
+    "narrative": [
+      "Saturn is the sixth planet from the Sun and is famous for its large and distinct ring system \u2014 though it is not the only planet with rings.",
+      "When Galileo Galilei first studied Saturn in the early 1600s, he thought it was an object with three parts. More than 40 years later, Christiaan Huygens proposed that they were rings.",
+      "The rings are made of ice and rock, and scientists are not yet sure how they formed. The gaseous planet is mostly hydrogen and helium and has dozens of moons."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "Known to the ancient Greeks; visible to the naked eye" },
+      { "label": "Named for", "value": "The Roman god of agriculture" },
+      { "label": "Diameter", "value": "120,500 km (74,900 mi)" },
+      { "label": "Orbit", "value": "29.5 Earth years" },
+      { "label": "Day", "value": "About 10.5 Earth hours" },
+      { "label": "Moons", "value": "82+" }
+    ]
+  },
+  {
+    "id": "uranus",
+    "name": "Uranus",
+    "image": "images/uranus.jpg",
+    "color": "#9ad3d6",
+    "au": 19.2,
+    "size": 22,
+    "diameterKm": 51120,
+    "orbitDays": 30687,
+    "dayHours": 17,
+    "moons": 27,
+    "narrative": [
+      "Uranus is the seventh planet from the Sun and something of an oddball. It has clouds of hydrogen sulfide \u2014 the same chemical that makes rotten eggs smell foul \u2014 and it rotates on its side, with its equator nearly at right angles to its orbit.",
+      "Astronomers believe an object twice the size of Earth collided with Uranus roughly four billion years ago, tilting it. That tilt causes extreme seasons lasting more than 20 years.",
+      "Methane in the atmosphere gives Uranus its blue-green tint. It has 27 known moons and 13 faint rings."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "1781, by William Herschel" },
+      { "label": "Named for", "value": "The personification of heaven in ancient myth" },
+      { "label": "Diameter", "value": "51,120 km (31,763 mi)" },
+      { "label": "Orbit", "value": "84 Earth years" },
+      { "label": "Day", "value": "17 Earth hours" },
+      { "label": "Moons", "value": "27" }
+    ]
+  },
+  {
+    "id": "neptune",
+    "name": "Neptune",
+    "image": "images/neptune.jpg",
+    "color": "#3f66c4",
+    "au": 30.05,
+    "size": 21,
+    "diameterKm": 49530,
+    "orbitDays": 60190,
+    "dayHours": 16,
+    "moons": 14,
+    "narrative": [
+      "Neptune is the eighth planet from the Sun and, on average, the coldest planet in the Solar System \u2014 the temperature at the top of its clouds is about minus 210 \u00b0C.",
+      "Neptune is roughly the same size as Uranus and is known for its supersonic winds. It lies more than 30 times as far from the Sun as Earth.",
+      "Neptune was the first planet predicted to exist using mathematics rather than direct observation. Irregularities in the orbit of Uranus led astronomers to calculate its position before Johann Galle observed it in 1846."
+    ],
+    "facts": [
+      { "label": "Discovery", "value": "1846" },
+      { "label": "Named for", "value": "The Roman god of water" },
+      { "label": "Diameter", "value": "49,530 km (30,775 mi)" },
+      { "label": "Orbit", "value": "165 Earth years" },
+      { "label": "Day", "value": "16 Earth hours" },
+      { "label": "Moons", "value": "14" }
+    ]
+  }
+]

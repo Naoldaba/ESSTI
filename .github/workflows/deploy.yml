@@ -1,0 +1,35 @@
+name: Deploy client to GitHub Pages
+
+# Publishes the static site in client/ to GitHub Pages on every push to main.
+# The backend (server/) is NOT deployed here — host it separately (Render,
+# Railway, Fly.io, a VM, etc.) and point the frontend at it with
+# window.ESSTI_API_BASE or the ?api= query parameter.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: client
+      - id: deployment
+        uses: actions/deploy-pages@v4

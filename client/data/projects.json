@@ -1,0 +1,38 @@
+[
+  {
+    "title": "ETRSS-1",
+    "icon": "fa-satellite",
+    "year": "2019",
+    "body": "Ethiopia's first earth-observation satellite, launched in December 2019. It supports agriculture, mining, forestry, and environmental monitoring."
+  },
+  {
+    "title": "ET-SMART-RSS",
+    "icon": "fa-satellite-dish",
+    "year": "2020",
+    "body": "A multispectral remote-sensing micro-satellite that expands the country's earth-observation capacity."
+  },
+  {
+    "title": "Entoto Observatory & Research Center",
+    "icon": "fa-binoculars",
+    "year": "",
+    "body": "Home to optical telescopes near Addis Ababa, anchoring astronomy and astrophysics research and public outreach."
+  },
+  {
+    "title": "Ground Stations",
+    "icon": "fa-tower-broadcast",
+    "year": "",
+    "body": "Command, control, and data-reception infrastructure for satellite operations and downlink."
+  },
+  {
+    "title": "Geospatial Services",
+    "icon": "fa-map-location-dot",
+    "year": "",
+    "body": "National mapping, land administration, and data products delivered to partner institutions."
+  },
+  {
+    "title": "CubeSat & Capacity Building",
+    "icon": "fa-cube",
+    "year": "",
+    "body": "Small-satellite development programs that train engineers and grow in-country capability."
+  }
+]

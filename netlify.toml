@@ -1,0 +1,10 @@
+# Netlify: publish the static client. The backend is hosted separately.
+[build]
+  publish = "client"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

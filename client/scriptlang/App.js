@@ -21,6 +21,18 @@
     revealTargets.forEach((el) => el.classList.add("show"));
   }
 
+  // Reading-progress bar across the top of the page.
+  const progress = document.createElement("div");
+  progress.className = "read-progress";
+  document.body.appendChild(progress);
+  const updateProgress = () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  };
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  updateProgress();
+
   // Back-to-top button (created once, shown after scrolling down).
   const toTop = document.createElement("button");
   toTop.className = "to-top";

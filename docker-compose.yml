@@ -1,0 +1,26 @@
+# Local PostgreSQL for ESSTI development.
+#   docker compose up -d        # start
+#   docker compose down         # stop (keeps data)
+#   docker compose down -v      # stop and wipe data
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: essti-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: essti
+    ports:
+      # Host 5440 -> container 5432 (host 5432/5433 may be taken by a native Postgres)
+      - "5440:5432"
+    volumes:
+      - essti-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d essti"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  essti-pgdata:

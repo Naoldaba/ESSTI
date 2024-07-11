@@ -39,6 +39,7 @@
           <ul>${navLinks(false)}</ul>
         </nav>
         <div class="header-actions">
+          <button class="theme-toggle" id="search-btn" type="button" aria-label="Search" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
           <a class="btn" href="registration.html">Register</a>
           <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
           <button class="nav-toggler" type="button" aria-expanded="false" aria-controls="nav-drop" aria-label="Open menu">

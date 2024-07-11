@@ -30,7 +30,7 @@
         </section>
 
         <section id="about" class="sec-2">
-            <img id="about-image" src="images/entoto.jfif" alt="Entoto Observatory and Research Center near Addis Ababa">
+            <img loading="lazy" decoding="async" id="about-image" src="images/entoto.jfif" alt="Entoto Observatory and Research Center near Addis Ababa">
             <div class="about-text">
                 <h2>About Us</h2>
                 <p>The establishment of the Ethiopian Space Science and
@@ -53,7 +53,7 @@
         <h1 id="sec-3-heading">Astronomy: Cosmic Bodies</h1>
         <section id="sec-3" class="sec-3">
             <div class="star">
-                <img id="star" class="hiddenx" src="images/star_subtopic.jpg" alt="A field of bright stars">
+                <img loading="lazy" decoding="async" id="star" class="hiddenx" src="images/star_subtopic.jpg" alt="A field of bright stars">
             </div>
             <div>
                 <p>Stars are the most widely recognized astronomical
@@ -71,7 +71,7 @@
                    <div id="extra-info"><a href="planet.html">Learn More</a></div>
             </div>
             <div class="milky-way">
-                <img src="images/milyway-subtopic.jpg" id="milkyway" class="hiddenx" alt="The Milky Way galaxy arching across the night sky">
+                <img loading="lazy" decoding="async" src="images/milyway-subtopic.jpg" id="milkyway" class="hiddenx" alt="The Milky Way galaxy arching across the night sky">
             </div>
             <div>
                 <p>Did you know that our star, the Sun, is just one
@@ -89,7 +89,14 @@
                     called the singularity.</p>
             </div>
             <div class="black-hole">
-                <img src="images/blackhole-subtopic.jpg" id="blackhole" class="hiddeny" alt="Illustration of a black hole bending light around it">
+                <img loading="lazy" decoding="async" src="images/blackhole-subtopic.jpg" id="blackhole" class="hiddeny" alt="Illustration of a black hole bending light around it">
+            </div>
+        </section>
+
+        <section class="section apod-section">
+            <div class="container">
+                <h2 style="text-align:center">Picture of the Day</h2>
+                <div id="apod" class="apod"></div>
             </div>
         </section>
 
@@ -109,8 +116,10 @@
         <div id="site-footer"></div>
 
         <script defer src="scriptlang/components.js"></script>
+        <script defer src="scriptlang/search.js"></script>
         <script defer src="scriptlang/app.js"></script>
         <script defer src="scriptlang/api.js"></script>
         <script defer src="scriptlang/forms.js"></script>
+        <script defer src="scriptlang/apod.js"></script>
     </body>
 </html>

@@ -15,13 +15,27 @@ npm install
 cp .env.example .env        # then edit .env
 ```
 
-Create the database (once), e.g.:
+### Database — option A: Docker (recommended)
+From the repo root:
 
 ```bash
-# using psql
-createdb essti
-# or inside psql:  CREATE DATABASE essti;
+docker compose up -d        # starts PostgreSQL 16 on host port 5440
 ```
+
+This maps host **5440** → container 5432 to avoid clashing with any native
+Postgres already on 5432. The matching line in `.env` is:
+
+```
+DATABASE_URL=postgres://postgres:postgres@localhost:5440/essti
+```
+
+Stop with `docker compose down` (keeps data) or `docker compose down -v` (wipes it).
+
+### Database — option B: native Postgres
+```bash
+createdb essti              # or inside psql: CREATE DATABASE essti;
+```
+Then set `DATABASE_URL` to your instance (default port 5432).
 
 Edit `.env` — set `DATABASE_URL`, a strong `JWT_SECRET`, and `ADMIN_EMAIL` / `ADMIN_PASSWORD`.
 
